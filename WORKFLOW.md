@@ -61,6 +61,9 @@ gh の「有効なアカウント」がどちらでも、必ず `kshirane-person
    （problem.md の「前の回までの作業が終わっている場合は main から」の前提に合わせるため）
 8. 講座の提出フォームに、リポジトリの URL（`https://github.com/kshirane-personal/lecture-ai-engineering-2026`）を記入する。
    運営はリポジトリを見に来るので、フォームを送る前に 7 の merge を済ませ、`main` に記入済みの answer.md がある状態にする
+9. **じっくり学ぶ**（提出の後）：Claude Code に「第N回を解説して」と頼むと、演習・宿題を実際に実行した出力に解説を付けた
+   ノートブック `notes/lecNN_walkthrough.ipynb` ができる（手順は `.claude/skills/lecture-walkthrough/SKILL.md`）。
+   Cursor で開けば読むだけなら準備はいらない。セルを実行し直すときは、カーネルに `.venv` を選ぶ
 
 ### PR を出す前の確認
 
